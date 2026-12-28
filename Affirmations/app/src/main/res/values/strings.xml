@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation_1">Every small step moves me closer to my goals.</string>
+    <string name="affirmation_2">I learn something valuable from every challenge.</string>
+    <string name="affirmation_3">Progress matters more than perfection.</string>
+    <string name="affirmation_4">My focus and consistency create real results.</string>
+    <string name="affirmation_5">I am capable of building great things.</string>
+    <string name="affirmation_6">Today is a fresh chance to grow stronger.</string>
+    <string name="affirmation_image_desc">Affirmation image</string>
+</resources>
