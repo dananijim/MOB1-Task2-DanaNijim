@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Courses</string>
+    <string name="architecture">Architecture</string>
+    <string name="business">Business</string>
+    <string name="culinary">Culinary</string>
+    <string name="design">Design</string>
+    <string name="drawing">Drawing</string>
+    <string name="fashion">Fashion</string>
+    <string name="film">Film</string>
+    <string name="photography">Photography</string>
+    <string name="course_image_desc">Course image</string>
+</resources>
